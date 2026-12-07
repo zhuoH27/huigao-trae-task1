@@ -1087,7 +1087,7 @@
   }
 
   // src/ui/main.js
-  var BUILD_TIME = true ? "2026-12-07T02:56:20.258Z" : "\u5F00\u53D1\u6784\u5EFA(\u672A\u6CE8\u5165)";
+  var BUILD_TIME = true ? "2026-12-07T03:05:57.603Z" : "\u5F00\u53D1\u6784\u5EFA(\u672A\u6CE8\u5165)";
   function sameBytes(a, b) {
     if (a.length !== b.length) return false;
     for (let i2 = 0; i2 < a.length; i2 += 1) {
